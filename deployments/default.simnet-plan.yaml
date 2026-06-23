@@ -61,4 +61,12 @@ genesis:
   - costs-5
   - pox-5
 plan:
-  batches: []
+  batches:
+  - id: 0
+    transactions:
+    - transaction-type: emulated-contract-publish
+      contract-name: mock-pyth-oracle
+      emulated-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
+      path: contracts/mock-pyth-oracle.clar
+      clarity-version: 3
+    epoch: '3.0'

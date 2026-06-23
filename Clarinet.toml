@@ -4,3 +4,8 @@ description = 'Oracle failure fixtures for testing oracle-dependent Clarity cont
 authors = []
 telemetry = false
 cache_dir = './.cache'
+
+[contracts.mock-pyth-oracle]
+path = 'contracts/mock-pyth-oracle.clar'
+clarity_version = 3
+epoch = 3.0
