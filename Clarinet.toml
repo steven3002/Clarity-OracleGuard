@@ -9,3 +9,8 @@ cache_dir = './.cache'
 path = 'contracts/mock-pyth-oracle.clar'
 clarity_version = 3
 epoch = 3.0
+
+[contracts.demo-lending]
+path = 'contracts/demo-lending.clar'
+clarity_version = 3
+epoch = 3.0

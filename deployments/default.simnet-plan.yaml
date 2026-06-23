@@ -69,4 +69,9 @@ plan:
       emulated-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
       path: contracts/mock-pyth-oracle.clar
       clarity-version: 3
+    - transaction-type: emulated-contract-publish
+      contract-name: demo-lending
+      emulated-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
+      path: contracts/demo-lending.clar
+      clarity-version: 3
     epoch: '3.0'
