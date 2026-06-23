@@ -1,0 +1,20 @@
+{
+  "name": "clarity-oracleguard",
+  "version": "0.1.0",
+  "description": "Clarinet-compatible oracle failure fixtures for testing oracle-dependent Clarity contracts on Stacks.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@stacks/clarinet-sdk": "^3.20.0",
+    "@stacks/transactions": "^7.4.0",
+    "@types/node": "^20.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.2.4",
+    "vitest-environment-clarinet": "^3.0.2"
+  }
+}

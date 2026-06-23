@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ESNext"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true
+  },
+  "include": [
+    "node_modules/@stacks/clarinet-sdk/vitest-helpers/src/global.d.ts",
+    "node_modules/@stacks/clarinet-sdk/vitest-helpers/src/vitest.d.ts",
+    "tests",
+    "vitest.config.ts"
+  ]
+}

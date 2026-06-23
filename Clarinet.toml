@@ -1,0 +1,6 @@
+[project]
+name = 'clarity-oracleguard'
+description = 'Oracle failure fixtures for testing oracle-dependent Clarity contracts on Stacks.'
+authors = []
+telemetry = false
+cache_dir = './.cache'

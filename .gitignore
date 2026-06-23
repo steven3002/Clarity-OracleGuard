@@ -1,0 +1,12 @@
+dtl1
+
+node_modules
+**/.cache/**
+coverage/
+lcov.info
+costs-reports.json
+history.txt
+**/settings/Mainnet.toml
+**/settings/Testnet.toml
+*.log
+.DS_Store
