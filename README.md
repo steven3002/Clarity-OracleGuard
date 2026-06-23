@@ -36,7 +36,7 @@ malformed**. OracleGuard fills that gap with reusable local fixtures.
 ## Setup
 
 ```bash
-git clone <your-repo-url> clarity-oracleguard
+git clone https://github.com/steven3002/Clarity-OracleGuard.git
 cd clarity-oracleguard
 npm install
 ```
@@ -106,6 +106,3 @@ An 8-week, three-milestone plan:
 - A **CLI**: `npx clarity-oracleguard init` and `npx clarity-oracleguard list-scenarios`.
 - Expanded **documentation** and a **release** (npm-ready or GitHub package).
 
-## License
-
-MIT
